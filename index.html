@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <title>Лучший покер рум — Покерный клуб №1</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101311;
+      --panel: #171c19;
+      --text: #f3f4ef;
+      --muted: #aeb7ae;
+      --line: rgba(235, 242, 233, .14);
+      --accent: #d8e3d2;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% 43%, rgba(75, 102, 78, .16), transparent 42%),
+        linear-gradient(145deg, #0d100e 0%, #151a16 52%, #0d100e 100%);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+    }
+    .frame {
+      width: min(100%, 1060px);
+      min-height: min(720px, calc(100vh - 56px));
+      border: 1px solid var(--line);
+      background: linear-gradient(160deg, rgba(25, 32, 27, .94), rgba(15, 19, 16, .97));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(28px, 6vw, 76px);
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .frame::before {
+      content: "♠";
+      position: absolute;
+      z-index: -1;
+      right: -0.06em;
+      top: 50%;
+      transform: translateY(-53%);
+      font-family: Georgia, serif;
+      font-size: clamp(250px, 48vw, 610px);
+      line-height: .8;
+      color: rgba(224, 235, 220, .035);
+      pointer-events: none;
+    }
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+    .mark { color: var(--accent); font-size: 19px; letter-spacing: 0; }
+    main { width: min(100%, 680px); padding: 76px 0 84px; }
+    h1 {
+      margin: 0 0 34px;
+      max-width: 700px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(48px, 8.2vw, 100px);
+      letter-spacing: -.055em;
+      line-height: .98;
+    }
+    h1 span { display: block; color: var(--accent); }
+    .club {
+      margin: 0 0 48px;
+      color: var(--muted);
+      font-size: clamp(13px, 1.5vw, 15px);
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+    .offers { display: grid; gap: 0; width: min(100%, 440px); }
+    .offer {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 17px 0;
+      border-top: 1px solid var(--line);
+      font-size: clamp(17px, 2vw, 21px);
+      letter-spacing: -.02em;
+    }
+    .suit { width: 20px; color: var(--accent); font-family: Georgia, serif; font-size: 21px; text-align: center; }
+    .cta-wrap { margin-top: 52px; }
+    .cta {
+      min-width: 190px;
+      min-height: 58px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      padding: 0 25px;
+      color: #111712;
+      background: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 650;
+      letter-spacing: .04em;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .cta:hover { background: #fff; transform: translateY(-2px); }
+    .arrow { font-size: 20px; font-weight: 400; }
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      color: #788279;
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 560px) {
+      body { padding: 12px; }
+      .frame { min-height: calc(100svh - 24px); padding: 25px 23px; }
+      main { padding: 72px 0 84px; }
+      .topline { font-size: 9px; }
+      .bottom { font-size: 8px; }
+      .cta { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+  </style>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '3130495510623449');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <div class="frame">
+    <div class="topline">
+      <span class="mark">♠</span>
+      <span>♠ &nbsp; ♦ &nbsp; ♣ &nbsp; ♥</span>
+    </div>
+
+    <main>
+      <h1>Лучший<br><span>покер рум</span></h1>
+      <p class="club">♠ Покерный клуб №1</p>
+
+      <div class="offers">
+        <div class="offer"><span class="suit">♦</span><span>Элитный покер</span></div>
+        <div class="offer"><span class="suit">♣</span><span>Покер высшей лиги</span></div>
+        <div class="offer"><span class="suit">♥</span><span>Твой стол в элите</span></div>
+      </div>
+
+      <div class="cta-wrap">
+        <a class="cta" href="https://t.me/+dm8CamG_BfljODEy" target="_blank" rel="noopener noreferrer">
+          <span>Играть</span><span class="arrow">→</span>
+        </a>
+      </div>
+    </main>
+
+    <div class="bottom">
+      <span>♠</span>
+      <span>♦ &nbsp; ♣ &nbsp; ♥</span>
+    </div>
+  </div>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3130495510623449&ev=PageView&noscript=1" alt=""></noscript>
+</body>
+</html>
